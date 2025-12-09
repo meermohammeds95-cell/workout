@@ -1,0 +1,6 @@
+node_modules/
+.env
+process.env.PORT
+package-lock.json
+.DS_Store
+.vscode/
